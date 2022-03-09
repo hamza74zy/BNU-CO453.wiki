@@ -59,15 +59,15 @@ If choices of distance units are 1 to 3 then entering 4 should lead to an error 
 ![Screen Shot](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App01-Images/invalide%20n%201-3.png)
 
 ### Screen Shot 4
-# _Feet to Miles_
+### _Feet to Miles_
 ![Screen Shot](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App01-Images/feet%20to%20miles%20n.2.png)
-# _Miles to Metres_
+### _Miles to Metres_
 ![Screen Shot](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App01-Images/miles%20to%20metres%20n3.png)
-# _Metres to Miles_
+### _Metres to Miles_
 ![Screen Shot](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App01-Images/metres%20to%20miles%20n.4.png)
-# _Feet to Metres_
+### _Feet to Metres_
 ![Screen Shot](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App01-Images/feet%20to%20metres%20.5.png)
-# _Metres to Feet_
+### _Metres to Feet_
 ![Screen Shot](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App01-Images/metres%20to%20feeet%20n.6.png)
 
 ## Feature Testing
