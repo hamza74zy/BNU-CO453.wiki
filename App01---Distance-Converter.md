@@ -97,9 +97,9 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add more units to convert as the conversion is limited to three units only
+2. Add an exit option on the menu.
+3. Improve the interface of the calculator
+4. Multiple conversion. The conversion would continue until the user choose exit option
+5. Need validation input to stop the program when there is an error
 
