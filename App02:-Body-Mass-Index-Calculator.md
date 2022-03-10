@@ -50,14 +50,21 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 2. Inputting values
 3. Outputting results
 4. Displaying a message to BAME groups    
-
-*Please replace this example console screen shot*    
-
-![Imperial Normal](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Imperial%20Normal%201.png) 
-![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Imperial%20Normal%201.png)    
-![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Imperial%20Normal%201.png)    
-![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Imperial%20Normal%201.png)    
-![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Imperial%20Normal%201.png)       
+   
+_### Imperial Normal_
+![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Imperial%20Normal%201.png)
+_### Metric Underweight  _  
+![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Metric%20Underweight%202.png)    
+_### Imperial Overweight_
+![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Imperial%20Overweight3.png)   
+_### Metric Obese Class I_
+![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Metric%20Obese%20Class%20I.png)    
+_### Imperial Obese Class II_
+![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Imperial%20Obese%20Class%20II.png)  
+_### Metric Obese Class III   _  
+![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Metric%20Obese%20Class%20III.png)  
+Console Validation
+![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Console%20Validation.png)  
 
 ### Web Screen Shots 
 *Please replace or remove these web example screen shots*    
