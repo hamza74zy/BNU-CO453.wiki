@@ -51,7 +51,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Outputting results
 4. Displaying a message to BAME groups    
    
-_### Imperial Normal_
+Imperial Normal
 ![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Imperial%20Normal%201.png)
 _### Metric Underweight_  
 ![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Metric%20Underweight%202.png)
