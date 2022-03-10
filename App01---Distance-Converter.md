@@ -36,7 +36,7 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## UML Design
 ### Activity Diagram
-*The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
+
 ![Activity Diagram](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App01-Images/AD_MilesToFeet.jpg)
 ![Activity Diagram](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App01-Images/ActivityDiagram.jpg)
 ### Class Diagram
@@ -92,9 +92,9 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error & repeat | Pass |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat | Error & repeat | Pass |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Error & repeat | Pass |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error Message from VS | System.FormatException: 'Input string was not in a correct format.' |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | Error Message | Error Message 'Invalid input' but program is still running with NoUnit as the chosen unit |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Error Message | Error Message 'Invalid input' but program is still running with NoUnit as the chosen unit |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
