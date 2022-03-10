@@ -53,17 +53,17 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
    
 Imperial Normal
 ![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Imperial%20Normal%201.png)
-_### Metric Underweight_  
+Metric Underweight
 ![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Metric%20Underweight%202.png)
-_### Imperial Overweight_
+Imperial Overweight
 ![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Imperial%20Overweight3.png)
-_### Metric Obese Class I_
+Metric Obese Class I
 ![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Metric%20Obese%20Class%20I.png)
-_### Imperial Obese Class II_
+Imperial Obese Class II
 ![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Imperial%20Obese%20Class%20II.png)
-_### Metric Obese Class III_  
+Metric Obese Class III
 ![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Metric%20Obese%20Class%20III.png)
-_### Console Validation_
+Console Validation
 ![BMI Calculator](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App02/Console%20Validation.png)  
 
 ### Web Screen Shots 
