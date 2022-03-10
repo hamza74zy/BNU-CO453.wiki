@@ -95,8 +95,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add an exit option on the console menu
+2. Added suggestion on how to lose weight or gain weight for the underweight and overweight
+3. Improve the web interface by putting the result on the same page
+4. Add more input for the user including age or gender for more accurate calculation
+5. Multiple calculation. The calculation would continue until the user choose exit option
