@@ -41,7 +41,7 @@ Only one of the the following features is required to achieve an outstanding app
 ![Activity Diagram](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App01-Images/ActivityDiagram.jpg)
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
-
+![Screen Shot](https://github.com/hamza74zy/BNU-CO453/blob/master/ConsoleAppProject/Images/App01-Images/UMLClassDiagram.png)
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
